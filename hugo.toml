@@ -1,0 +1,10 @@
+baseURL = "https://erikjamesvisuals.com"
+languageCode = "en-us"
+title = "Erik James Visuals"
+theme = ""
+
+[params]
+  description = "Street, Portrait, Landscape & Film Photography — Houston, TX"
+
+[markup.goldmark.renderer]
+  unsafe = true

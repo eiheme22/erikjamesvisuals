@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="post">
+  <div class="post-header">
+    <span class="blog-tag">{{ .Params.category }}</span>
+    <h1 class="post-title">{{ .Title }}</h1>
+    <p class="post-date">{{ .Date.Format "January 2, 2006" }}</p>
+  </div>
+  <div class="post-body">
+    {{ .Content }}
+  </div>
+  <div class="post-footer">
+    <a href="/blog" class="back-link">← Back to Blog</a>
+  </div>
+</article>
+{{ end }}

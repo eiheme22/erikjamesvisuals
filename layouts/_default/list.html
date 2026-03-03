@@ -1,0 +1,26 @@
+{{ define "main" }}
+<section class="blog-page">
+  <div class="blog-page-header reveal">
+    <p class="s-label">From the Field</p>
+    <h1 class="s-title">Blog</h1>
+    <p class="blog-page-desc">Stories behind the shots — gear, process, locations, and the philosophy of seeing.</p>
+  </div>
+  <div class="blog-grid">
+    {{ range .Pages }}
+    <a href="{{ .Permalink }}" class="blog-card-link">
+      <div class="blog-card reveal">
+        <div class="blog-card-img"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">{{ .Params.category }}</span>
+          <h2 class="blog-title">{{ .Title }}</h2>
+          <p class="blog-excerpt">{{ .Summary }}</p>
+          <span class="blog-date">{{ .Date.Format "January 2, 2006" }}</span>
+        </div>
+      </div>
+    </a>
+    {{ else }}
+    <p class="no-posts">No posts yet — check back soon.</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
